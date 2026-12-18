@@ -1,0 +1,32 @@
+{
+  "name": "android-skills",
+  "version": "0.0.1",
+  "description": "Android skills is Opensource Android AI Skills shared repo. As it is opensource your are welcomed to propose adding new skills or request updating existing ones, please feel free to create a PR.",
+  "author": {
+    "name": "Opensource Skills / Android",
+    "url": "https://github.com/Shady-Selim"
+  },
+  "repository": "https://github.com/Shady-Selim/Android-AI-Skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "android",
+    "kotlin",
+    "jetpack-compose",
+    "skills",
+    "ai"
+  ],
+  "interface": {
+    "displayName": "Yassir Android Skills",
+    "shortDescription": "Opensource Android AI Skills.",
+    "longDescription": "Android skills is Opensource Android AI Skills shared repo. As it is opensource your are welcomed to propose adding new skills or request updating existing ones, please feel free to create a PR.",
+    "developerName": "Opensource Skills / Android",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://github.com/Shady-Selim/Android-AI-Skills",
+    "defaultPrompt": [
+      "Check Compose Performance."
+    ]
+  }
+}
