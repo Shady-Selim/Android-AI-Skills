@@ -1,0 +1,20 @@
+{
+  "name": "android-skills",
+  "description": "Opensource Android AI Skills",
+  "owner": {
+    "name": "Opensource Skills / Android"
+  },
+  "plugins": [
+    {
+      "name": "android-skills",
+      "description": "Android skills is Opensource Android AI Skills shared repo. As it is opensource your are welcomed to propose adding new skills or request updating existing ones, please feel free to create a PR.",
+      "author": {
+        "name": "Opensource Skills / Android"
+      },
+      "category": "development",
+      "source": "./",
+      "homepage": "https://github.com/Shady-Selim/Android-AI-Skills",
+      "license": "Apache-2.0"
+    }
+  ]
+}
