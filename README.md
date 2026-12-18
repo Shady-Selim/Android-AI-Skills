@@ -74,13 +74,13 @@ codex plugin marketplace add shady-selim/android-ai-skills
 ```
 
 ```bash
-codex plugin add shady-selim@shady-selim
+codex plugin add android-skills@shady-selim
 ```
 
 To refresh the Codex marketplace after a new release:
 
 ```bash
-codex plugin marketplace upgrade shady-selim
+codex plugin marketplace upgrade android-skills
 ```
 
 ### Keep the Claude Code plugin up to date
@@ -112,14 +112,14 @@ session starts and asks you to run `/reload-plugins` when a new version arrives.
 run these inside a Claude Code session:
 
 ```
-/plugin marketplace update shady-selim
+/plugin marketplace update android-skills
 /reload-plugins
 ```
 
 or from the shell, then start a new session:
 
 ```bash
-claude plugin update shady-selim@shady-selim
+claude plugin update android-skills@shady-selim
 ```
 
 > **Maintainers:** Claude Code only delivers an update when `version` in
@@ -159,7 +159,7 @@ With every update or change, 2 files need to be pumped with new version to allow
 
 ```
 {
-  "name": "shady-selim",
+  "name": "android-skills",
   "version": "0.0.1",
   ...
 ```
