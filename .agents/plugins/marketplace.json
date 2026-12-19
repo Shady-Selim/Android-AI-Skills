@@ -1,7 +1,7 @@
 {
   "name": "android-skills",
   "interface": {
-    "displayName": "Opensource Android AI  Skills"
+    "displayName": "Opensource Android AI Skills"
   },
   "plugins": [
     {
@@ -9,7 +9,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Shady-Selim/Android-AI-Skills",
-        "ref": "main"
+        "ref": "master"
       },
       "policy": {
         "installation": "AVAILABLE",
