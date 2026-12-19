@@ -128,20 +128,24 @@ claude plugin update android-skills@shady-selim
 
 ### Install as an agent plugin from the GUI
 
-1- Navigate to Code
+#### 1- Navigate to Code
 <img width="286" height="73" alt="image" src="https://github.com/user-attachments/assets/9d852e20-c3d9-4628-8546-8f64e2b4e804" />
 
-1- Open Claude settings
-<img width="283" height="890" alt="image" src="https://github.com/user-attachments/assets/7794757a-8d40-46c2-afeb-efa89fed69e2" />
+#### 2- Go to `Plugins` -> `Add` -> `Add Marketplace`
+<img width="1086" height="308" alt="image" src="https://github.com/user-attachments/assets/35fd6ac9-fe5f-4b05-b59f-25a6fdc34f31" />
 
-2- Go to `Customize` -> `Plugins`
-<img width="1036" height="550" alt="image" src="https://github.com/user-attachments/assets/52380e8f-903c-4da7-8a3b-8648cd0ba83b" />
+#### 3- Add our repo URL `https://github.com/Shady-Selim/Android-AI-Skills` and select `-> Use ...`
+<img width="538" height="327" alt="image" src="https://github.com/user-attachments/assets/e067657d-0f13-497e-a5b0-3339e7afda53" />
 
-3- Select `Add marketplace` from `+ Add` menu
-<img width="516" height="176" alt="image" src="https://github.com/user-attachments/assets/d76967a8-c495-4182-8d54-0d34b7c14b62" />
+#### 4- Click `Sync`
+<img width="525" height="360" alt="image" src="https://github.com/user-attachments/assets/b2599aab-eb95-4e5a-ae06-da25c909c9e9" />
 
-4- Add our repo URL `shady-selim/android-ai-skills` and click `Sync`
-<img width="725" height="292" alt="image" src="https://github.com/user-attachments/assets/e94a8d7e-6be2-44aa-a166-da2011be9440" />
+#### 5- Click `Add to this computer`
+<img width="788" height="233" alt="image" src="https://github.com/user-attachments/assets/90b81044-42a4-4275-a437-a437dd33e298" />
+
+#### 6- Agree and Enjoy. Now our Opensource Skills are ready to be used with any project and on any device, even mobile
+<img width="838" height="328" alt="image" src="https://github.com/user-attachments/assets/6abc13ee-4b43-4a18-8c8c-fac149ab8e34" />
+
 
 ### Activate skills
 
